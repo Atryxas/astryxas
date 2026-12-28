@@ -397,8 +397,9 @@ function draft(){
  return 'Здравствуйте! '+intro+(notes.value.trim()?'\n\n'+notes.value.trim():'');
 }
 function updateDraft(){
+ $('#contactBot').href='https://t.me/AstryxasFinderBot?start=site_'+Math.max(0,kind.selectedIndex);
 
- statusMsg.textContent='Сообщение останется у вас до отправки в чате.';
+ statusMsg.textContent='Скопируйте описание, откройте бота и вставьте текст после запуска. Подтвердите заявку в Telegram.';
  $('#fallback').hidden=true;
 }
 $('#brief').addEventListener('submit',e=>e.preventDefault());
@@ -406,7 +407,7 @@ $('#brief').addEventListener('input',updateDraft);
 $('.copy').onclick=async()=>{
  try{
   await navigator.clipboard.writeText(draft());
-  statusMsg.textContent='Текст скопирован. Его можно вставить в переписку.';
+  statusMsg.textContent='Теперь откройте бота, нажмите «Запустить» и вставьте текст.';
  }catch{
   const fallback=$('#fallback');fallback.value=draft();fallback.hidden=false;fallback.select();
   statusMsg.textContent='Текст выделен. Выберите «Копировать» на телефоне или нажмите Ctrl+C.';
