@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ASTRYXAS — веб-дизайн и разработка сайтов</title>
+  <meta name="description" content="Веб-дизайн и разработка сайтов на заказ. Три интерактивных проекта от ASTRYXAS — парфюмерная витрина, выездной автосервис и атлас планет.">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="art/star.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M12 4l8 8-8 8"/></symbol>
+  <symbol id="star" viewBox="0 0 40 40"><path d="M20 0v40M0 20h40M10 2.68l20 34.64M2.68 10l34.64 20M2.68 30l34.64-20M10 37.32l20-34.64" stroke-width="4.3"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
+</svg>
+<a href="#work" class="skip">Перейти к работам</a>
+<div id="top"></div>
+<header class="wrap head">
+  <a class="brand" href="#top" aria-label="ASTRYXAS, в начало"><svg><use href="#star"/></svg>ASTRYXAS</a>
+  <nav aria-label="Разделы сайта" id="nav">
+    <a href="#work" data-title="Портфолио">Портфолио</a>
+    <a href="#services" data-title="Услуги">Услуги</a>
+    <a href="#about" data-title="Обо мне">Обо мне</a>
+  </nav>
+  <a class="btn discuss" href="#contact" data-title="Обсудить проект">Обсудить проект <svg class="ne"><use href="#arrow"/></svg></a>
+  <button type="button" class="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+</header>
+<main>
+  <section class="hero wrap" aria-label="Веб-дизайн и разработка сайтов">
+    <h1 class="sr">Дизайн и разработка сайтов на заказ</h1>
+    <div class="role design">
+      <span class="role-title">Дизайн</span>
+      <p>Создаю визуальный стиль<br>и интерфейсы сайтов.</p>
+    </div>
+    <div class="portrait" data-split>
+      <div class="layers" aria-hidden="true">
+        <div class="print">
+          <img width="1120" height="1400" draggable="false" alt="" src="art/engraving.webp" fetchpriority="high" id="bust">
+          <svg class="orbit" viewBox="0 0 410 500" fill="none">
+            <g stroke="currentColor">
+              <path d="M84 153C13 202-17 248 1 270c28 35 159-4 270-66s160-126 143-147c-23-28-120-4-207 30" stroke-width="2.2"/>
+              <path d="M75 162c-71 53-89 95-71 110 44 31 204-34 282-78" stroke-width=".95"/>
+            </g>
+            <path fill="currentColor" d="M45 181q5 33 32 34-27 4-32 35-5-31-32-35 27-1 32-34Z"/>
+            <path fill="currentColor" d="M14 171q2 13 13 15-11 1-13 15-2-14-13-15 11-2 13-15Z"/>
+          </svg>
+        </div>
+        <div class="pixels">
+          <canvas id="typeface"></canvas>
+          <div class="fragment" id="fragment"></div>
+        </div>
+      </div>
+      <div class="ruler" aria-hidden="true">
+        <div class="grip"><svg viewBox="0 0 32 24"><path d="M11 6l-6 6 6 6m10-12 6 6-6 6"/></svg></div>
+      </div>
+      <input type="range" min="0" max="100" step="1" value="50" id="split" aria-label="Передвиньте границу между гравюрой и кодом" aria-valuetext="Дизайн и код поровну">
+    </div>
+    <div class="role code">
+      <span class="role-title"><i>&lt;</i>Код<i>/&gt;</i></span>
+      <p>Разрабатываю адаптивные<br>сайты с анимацией и 3D.</p>
+    </div>
+    <a class="to-work" href="#work" data-title="Портфолио"><svg class="down"><use href="#arrow"/></svg>Смотреть работы</a>
+  </section>
+
+  <section id="work" class="work wrap" tabindex="-1">
+    <div class="work-bar">
+      <h2>Избранные работы<sup>03</sup></h2>
+      <div role="group" aria-label="Вид портфолио" class="view">
+        <button type="button" data-view="gallery" aria-pressed="true"><svg viewBox="0 0 20 20"><path d="M2 3h6v14H2zm10 0h6v14h-6z"/></svg>Галерея</button>
+        <button type="button" data-view="list" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M1 4h18M1 10h18M1 16h18"/></svg>Список</button>
+      </div>
+    </div>
+    <div class="projects">
+      <article class="project" data-id="avelune">
+        <a class="cover" href="#avelune" data-title="AVELUNE Paris" aria-label="Смотреть видео о сайте «AVELUNE Paris», 0:17">
+          <span class="scenery" aria-hidden="true"></span>
+          <span class="monitor" aria-hidden="true">
+            <video muted playsinline preload="none" poster="art/avelune-site.jpg" data-film="films/avelune.mp4"></video>
+          </span>
+          <span class="pocket" aria-hidden="true"><img src="art/avelune-phone.jpg" width="488" height="1055" alt=""></span>
+        </a>
+        <div class="caption">
+          <div class="eyebrow"><span>01</span> Витрина парфюмерного дома</div>
+          <a class="name" href="#avelune" data-title="AVELUNE Paris"><h3>AVELUNE Paris</h3></a>
+          <p>Коллекция ароматов, подбор по нотам и история марки.</p>
+          <div class="actions">
+            <a class="watch" href="#avelune" data-title="AVELUNE Paris"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" stroke="none" d="M5 2.8v14.4c0 .78.8 1.1 1.44.72l11-7.2c.55-.38.55-1.08 0-1.44l-11-7.2C5.8 1.7 5 2.02 5 2.8Z"/></svg>Смотреть видео <span>0:17</span></a>
+            <a class="external" target="_blank" rel="noopener noreferrer" href="https://atryxas.github.io/avelune-paris/" aria-label="Открыть сайт «AVELUNE Paris» в новой вкладке">Открыть сайт <svg class="ne"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="project" data-id="road">
+        <a class="cover" href="#road" data-title="На ходу" aria-label="Смотреть видео о сайте «На ходу», 0:19">
+          <span class="scenery" aria-hidden="true"></span>
+          <span class="monitor" aria-hidden="true">
+            <video muted playsinline preload="none" poster="art/road-site.jpg" data-film="films/road.mp4"></video>
+          </span>
+          <span class="pocket" aria-hidden="true"><img src="art/road-phone.jpg" width="488" height="1055" alt=""></span>
+        </a>
+        <div class="caption">
+          <div class="eyebrow"><span>02</span> Сайт выездного автосервиса</div>
+          <a class="name" href="#road" data-title="На ходу"><h3>На ходу</h3></a>
+          <p>Смена дня и ночи, выбор услуги и заявка с расчётом цены.</p>
+          <div class="actions">
+            <a class="watch" href="#road" data-title="На ходу"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" stroke="none" d="M5 2.8v14.4c0 .78.8 1.1 1.44.72l11-7.2c.55-.38.55-1.08 0-1.44l-11-7.2C5.8 1.7 5 2.02 5 2.8Z"/></svg>Смотреть видео <span>0:19</span></a>
+            <a class="external" target="_blank" rel="noopener noreferrer" href="https://atryxas.github.io/roadside-demo/?v=e42bd28" aria-label="Открыть сайт «На ходу» в новой вкладке">Открыть сайт <svg class="ne"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="project" data-id="orbit">
+        <a class="cover" href="#orbit" data-title="Орбита" aria-label="Смотреть видео о сайте «Орбита», 0:18">
+          <span class="scenery" aria-hidden="true"></span>
+          <span class="monitor" aria-hidden="true">
+            <video muted playsinline preload="none" poster="art/orbit-site.jpg" data-film="films/orbit.mp4"></video>
+          </span>
+          <span class="pocket" aria-hidden="true"><img src="art/orbit-phone.jpg" width="488" height="1055" alt=""></span>
+        </a>
+        <div class="caption">
+          <div class="eyebrow"><span>03</span> Интерактивный 3D-атлас</div>
+          <a class="name" href="#orbit" data-title="Орбита"><h3>Орбита</h3></a>
+          <p>Вращение планет, карта орбит и сравнение размеров.</p>
+          <div class="actions">
+            <a class="watch" href="#orbit" data-title="Орбита"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" stroke="none" d="M5 2.8v14.4c0 .78.8 1.1 1.44.72l11-7.2c.55-.38.55-1.08 0-1.44l-11-7.2C5.8 1.7 5 2.02 5 2.8Z"/></svg>Смотреть видео <span>0:18</span></a>
+            <a class="external" target="_blank" rel="noopener noreferrer" href="https://atryxas.github.io/orbita-solar-atlas/" aria-label="Открыть сайт «Орбита» в новой вкладке">Открыть сайт <svg class="ne"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="services wrap" id="services" tabindex="-1">
+    <div class="lead">
+      <h2>Услуги</h2>
+      <p>Стоимость и срок зависят от количества страниц, контента и интерактивных функций. Согласуем их до начала работы.</p>
+      <a class="line" href="#contact" data-title="Обсудить проект">Узнать стоимость <svg class="ne"><use href="#arrow"/></svg></a>
+    </div>
+    <div class="choices">
+      <details open><summary>Лендинг <svg><use href="#plus"/></svg></summary>
+        <div><p>Одна страница для услуги, события или запуска продукта. Выстрою путь от знакомства с предложением до заявки или перехода в мессенджер.</p>
+        <a href="#contact" data-service="Лендинг" data-title="Лендинг">Обсудить лендинг <svg class="ne"><use href="#arrow"/></svg></a></div>
+      </details>
+      <details><summary>Сайт-витрина <svg><use href="#plus"/></svg></summary>
+        <div><p>Покажу товары или работы крупным планом. Добавлю каталог, карточки с вариантами, поиск и подбор по параметрам. Подключение оплаты обсуждаем отдельно.</p>
+        <a href="#contact" data-service="Сайт-витрина" data-title="Сайт-витрина">Обсудить витрину <svg class="ne"><use href="#arrow"/></svg></a></div>
+      </details>
+      <details><summary>Интерактивный сайт <svg><use href="#plus"/></svg></summary>
+        <div><p>Для продукта, который хочется рассмотреть в движении. Сделаю интерактивную презентацию, сравнение моделей или 3D-сцену с управлением на телефоне.</p>
+        <a href="#contact" data-service="Интерактивный сайт" data-title="Интерактивный сайт">Обсудить интерактив <svg class="ne"><use href="#arrow"/></svg></a></div>
+      </details>
+      <details><summary>Редизайн <svg><use href="#plus"/></svg></summary>
+        <div><p>Разберу, где посетители могут запутаться. Пересоберу навигацию и первый экран, обновлю типографику и адаптирую сайт под разные устройства.</p>
+        <a href="#contact" data-service="Редизайн" data-title="Редизайн">Обсудить редизайн <svg class="ne"><use href="#arrow"/></svg></a></div>
+      </details>
+    </div>
+  </section>
+
+  <section id="about" class="about" tabindex="-1">
+    <div class="wrap">
+      <div class="seal" aria-hidden="true">
+        <svg viewBox="0 0 320 320"><defs><path id="loop" d="M160,160m-136,0a136,136 0 1,1 272,0a136,136 0 1,1 -272,0"/></defs>
+          <text><textPath href="#loop" textLength="854">ASTRYXAS • ВЕБ-ДИЗАЙН • ASTRYXAS • РАЗРАБОТКА • </textPath></text>
+          <use href="#star" x="68" y="68" width="184" height="184"/>
+        </svg>
+      </div>
+      <div>
+        <h2>Обо мне</h2>
+        <p class="statement">Я веду проект от первого эскиза до работающего сайта.</p>
+        <p>Работаю под именем ASTRYXAS. Сначала разбираюсь, зачем люди придут на вашу страницу. Для водителя важно быстро найти цену, для покупателя парфюма — представить аромат. От этого зависят и структура, и то, как сайт будет выглядеть.</p>
+        <p>Показываю прототип, обсуждаю с вами детали и собираю сайт. Перед запуском проверяю, как он работает на компьютере и телефоне.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact wrap" tabindex="-1">
+    <div class="lead">
+      <h2>Обсудить<br><em>проект?</em></h2>
+      <p>Составьте короткое описание задачи и отправьте его в чате, где получили ссылку на портфолио.</p>
+
+    </div>
+    <form id="brief">
+      <label for="kind">Что вам нужно?</label>
+      <select id="kind">
+        <option>Пока не знаю</option><option>Лендинг</option><option>Сайт-витрина</option><option>Интерактивный сайт</option><option>Редизайн</option>
+      </select>
+      <label for="notes">Расскажите о задаче</label>
+      <textarea id="notes" rows="3" maxlength="700" placeholder="Например, хочу показать коллекцию украшений и принимать заказы в Telegram"></textarea>
+      <div class="send-row">
+
+        <button type="button" class="btn copy">Скопировать текст</button>
+      </div>
+      <small role="status" id="result">Сообщение останется у вас до отправки в чате.</small>
+      <textarea id="fallback" hidden readonly aria-label="Текст для копирования"></textarea>
+    </form>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#top"><svg><use href="#star"/></svg>ASTRYXAS</a>
+  <a href="#top">Наверх <svg class="up"><use href="#arrow"/></svg></a>
+</footer>
+
+<dialog id="case" aria-labelledby="case-name">
+  <div class="case-shell">
+    <div class="case-head">
+      <button class="back"><svg class="left"><use href="#arrow"/></svg> К работам</button>
+      <h2 id="case-name"></h2>
+      <a href="#" class="btn visit" target="_blank" rel="noopener noreferrer">Открыть сайт <svg class="ne"><use href="#arrow"/></svg></a>
+    </div>
+    <div class="cinema">
+      <video id="screen" controls playsinline muted preload="metadata" width="1280" height="800"></video>
+      <p class="play-error" hidden>Не удалось воспроизвести видео. <a download>Скачать запись</a></p>
+      <div class="chapters" role="group" aria-label="Перейти к моменту видео"></div>
+    </div>
+    <p id="case-type"></p>
+    <div class="story"><h3>Задача</h3><p id="goal"></p>
+      <h3>Что попробовать</h3><p id="feature"></p></div>
+    <small id="credit" hidden>Текстуры планет — <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener noreferrer">Solar System Scope</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Для атласа адаптированы проекция, цвет и освещение.</small>
+    <a href="#work" class="next"><span>Следующая работа</span><strong></strong><svg><use href="#arrow"/></svg></a>
+  </div>
+</dialog>
+<div id="curtain" aria-hidden="true"><div><svg><use href="#star"/></svg><span></span></div></div>
+</body></html>
+
